@@ -1,31 +1,31 @@
-### Hola, soy Adrián Valverde Elizondo 👋
+### Hi, I'm Adrián Valverde Elizondo 👋
 
-Desarrollador **Full Stack y Móvil** con enfoque en **DevOps / DevSecOps**, en Costa Rica.
-Hago apps móviles con Flutter y React Native, webs con React y TypeScript, y pipelines que prueban, escanean y firman
-lo que llega a producción.
+**Full Stack & Mobile Developer** focused on **DevOps / DevSecOps**, based in Costa Rica.
+I build mobile apps with Flutter and React Native, web apps with React and TypeScript, and CI/CD pipelines that test,
+scan and sign everything that reaches production.
 
-Actualmente: desarrollador móvil y web en **Antit** (nearshoring). Antes: sistema de emergencias SisEmerg para la
-**Comisión Nacional de Emergencias** (UCR) y práctica en **4Geeks** (pagos).
+Currently: Mobile & Web Developer at **Antit** (nearshoring). Before that: the SisEmerg emergency-management system
+for Costa Rica's **National Emergency Commission** (University of Costa Rica) and an internship at **4Geeks** (payments).
 
 🌐 [pokedev-ops.pro](https://pokedev-ops.pro/) · 💼 [LinkedIn](https://www.linkedin.com/in/adri%C3%A1n-valverde-elizondo-750a351b2)
 
 ---
 
-#### Proyectos destacados
+#### Featured projects
 
-| Proyecto | Qué es | Área |
+| Project | What it is | Area |
 |---|---|---|
-| [**Sentinela**](https://github.com/poke1896/sentinela) | Detección de fraude con tarjetas en tiempo real y explicable, con simulador etiquetado, panel en vivo y tipo de cambio de Hacienda | Fintech · Backend · UX |
-| [**qsafe-gateway**](https://github.com/poke1896/qsafe-gateway) | API OAuth 2.0 con cifrado post-cuántico híbrido y cadena de suministro firmada · [demo](https://qsafe-gateway.vercel.app) | DevSecOps · Seguridad |
-| [**PXM Integration Platform**](https://github.com/poke1896/pxm-integration-platform) | Catálogo PIM/PXM con REST + GraphQL, webhooks firmados e integración con ERP · [demo](https://pxm-integration-platform.vercel.app) | Integraciones · Backend |
-| [**Turno**](https://github.com/poke1896/turno) | Estudio de caso UX/UI y prototipo: citas en clínicas públicas sin hacer fila · [prototipo](https://poke1896.github.io/turno/) | UX/UI · Accesibilidad |
-| [**Oeskn**](https://play.google.com/store/apps/details?id=com.oeskn.app) | App de cuidado de la piel con IA, versión Android a mi cargo (en Antit) | Móvil · Flutter |
+| [**Sentinela**](https://github.com/poke1896/sentinela) | Real-time, explainable card-fraud detection with a labelled transaction simulator, live dashboard and the official USD/CRC rate from Costa Rica's Ministry of Finance | Fintech · Backend · UX |
+| [**qsafe-gateway**](https://github.com/poke1896/qsafe-gateway) | OAuth 2.0 API with hybrid post-quantum encryption and a signed, scanned supply chain · [demo](https://qsafe-gateway.vercel.app) | DevSecOps · Security |
+| [**PXM Integration Platform**](https://github.com/poke1896/pxm-integration-platform) | PIM/PXM catalog with REST + GraphQL, signed webhooks and ERP integration · [demo](https://pxm-integration-platform.vercel.app) | Integrations · Backend |
+| [**Turno**](https://github.com/poke1896/turno) | UX/UI case study and prototype: booking public-clinic appointments without queuing at dawn · [prototype](https://poke1896.github.io/turno/) | UX/UI · Accessibility |
+| [**Oeskn**](https://play.google.com/store/apps/details?id=com.oeskn.app) | AI skincare app; I owned the Android version (at Antit) | Mobile · Flutter |
 
-#### Con qué trabajo
+#### Tech I work with
 
-**Móvil:** Flutter, Dart, React Native, Firebase  
-**Web:** React, Next.js, TypeScript, Node.js, Tailwind, REST y GraphQL  
+**Mobile:** Flutter, Dart, React Native, Firebase  
+**Web:** React, Next.js, TypeScript, Node.js, Tailwind, REST and GraphQL  
 **DevOps / DevSecOps:** GitHub Actions, Docker, CodeQL, Semgrep, Trivy, OWASP ZAP, Sigstore, SBOM  
-**Datos y nube:** SQL, Firestore, Google Cloud, AWS, Vercel
+**Data & cloud:** SQL, Firestore, Google Cloud, AWS, Vercel
 
-<sub>English: Full-stack & mobile developer (Flutter, React, TypeScript, Node.js) focused on DevOps/DevSecOps, based in Costa Rica.</sub>
+<sub>Español nativo · English B1</sub>
